@@ -449,15 +449,15 @@
     "motor": "eplayer"
   },
   {
-  "nombre": "Space HD (HEX)",
-  "url": "https://cdnbarinas.tvzamora.com/space/index.m3u8",
-  "categoria": "Cine",
-  "subcategoria": "Peliculas",
-  "logo": "",
-  "ua": "Mozilla/5.0 (Linux; Android 10; Chromecast) AppleWebKit/537.36",
-  "ref": "",
-  "origin": "",
-  "motor": "eplayer"
+    "nombre": "Space HD (HEX)",
+    "url": "https://cdnbarinas.tvzamora.com/space/index.m3u8",
+    "categoria": "Cine",
+    "subcategoria": "Peliculas",
+    "logo": "",
+    "ua": "Mozilla/5.0 (Linux; Android 10; Chromecast) AppleWebKit/537.36",
+    "ref": "",
+    "origin": "",
+    "motor": "eplayer"
   },
   {
     "nombre": "Xtrema Cartoons",
