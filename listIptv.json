@@ -1,17 +1,7 @@
 [
-  {
-    "nombre": "America Test",
-    "url": "https://cdn.cvattv.com.ar/live/c7eds/WarnerHD/SA_Live_dash_cenc/WarnerHD.mpd",
-    "categoria": "Cine",
-    "subcategoria": "Peliculas",
-    "logo": "",
-    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-    "ref": "https://cdn.cvattv.com.ar",
-    "origin": "https://cdn.cvattv.com.ar",
-    "motor": "eplayer"
-  },
   {"name":"XS Movies",
     "url":"https://stream-cdn-iad3.vaughnsoft.net/play/live_xsmovies.flv",
+    "logo":"https://raw.githubusercontent.com/TheBUSHIDO/canales/refs/heads/main/img/xsmovies.jpg"
     "group":"PELICULAS"
   },
   {"name":"Mega Extremo",
