@@ -18,15 +18,36 @@
     "url":"https://stream-cdn-iad3.vaughnsoft.net/play/live_mega_extremo.flv",
     "group":"PELICULAS"
   },
-  {"name":"XS Movies",
-    "url":"https://stream-cdn-iad3.vaughnsoft.net/play/live_xsmovies.flv",
+  {"name":"Mega Movies",
+    "url":"https://stream-cdn-iad3.vaughnsoft.net/play/live_megamovieshd.flv",
     "group":"PELICULAS"
+  },
+  {"name":"Mega Chavo",
+    "url":"https://stream-cdn-iad3.vaughnsoft.net/play/live_mega_chavo.flv",
+    "group":"COMEDIAS"
+  },
+  {"name":"Mega Kids",
+    "url":"https://stream-cdn-iad3.vaughnsoft.net/play/live_mega_kids.flv",
+    "group":"INFANTILES"
+  },
+  {"name":"Mega Bot",
+    "url":"https://stream-cdn-iad3.vaughnsoft.net/play/live_mega_bot.flv",
+    "group":"INFANTILES"
+  },
+  {"name":"Mega Simpsons",
+    "url":"https://stream-cdn-iad3.vaughnsoft.net/play/live_mega_simpsons.flv",
+    "group":"COMEDIAS"
+  },
+  
+  {"name":"Mega Simpsons",
+    "url":"https://stream-cdn-iad3.vaughnsoft.net/play/live_medieval_tv_series.flv",
+    "group":"SERIES"
   },
   {
     "name": "Cine.ar",
     "url": "https://cdn03.gigared.com.ar/live/eds/Cine_ar/sa_live_dash/Cine_ar.mpd",
     "logo": "https://geo.edge.pontiscloud.com:9002/images/61/CH_LOGO/400/400/0/0/98997452071605.png",
-    "group": "CINE_Y_SERIES",
+    "group": "PELICULAS",
     "drm": {
       "type": "clearkey",
       "headers": {
@@ -41,7 +62,7 @@
     "name": "Cinecanal",
     "url": "https://cdn03.gigared.com.ar/live/eds/Cinecanal/sa_live_dash/Cinecanal.mpd",
     "logo": "https://geo.edge.pontiscloud.com:9002/images/46/CH_LOGO/400/400/0/0/53485573073445.png",
-    "group": "CINE_Y_SERIES",
+    "group": "PELICULAS",
     "drm": {
       "type": "clearkey",
       "headers": {
@@ -56,7 +77,7 @@
     "name": "TNT",
     "url": "https://cdn03.gigared.com.ar/live/eds/TNT/sa_live_dash/TNT.mpd",
     "logo": "https://geo.edge.pontiscloud.com:9002/images/44/CH_LOGO/400/400/0/0/15119500074230.png",
-    "group": "CINE_Y_SERIES",
+    "group": "PELICULAS",
     "drm": {
       "type": "clearkey",
       "headers": {
@@ -71,7 +92,7 @@
     "name": "FX",
     "url": "https://cdn03.gigared.com.ar/live/eds/FX/sa_live_dash/FX.mpd",
     "logo": "https://geo.edge.pontiscloud.com:9002/images/97/CH_LOGO/400/400/0/0/35224800072040.png",
-    "group": "CINE_Y_SERIES",
+    "group": "PELICULAS",
     "drm": {
       "type": "clearkey",
       "headers": {
@@ -86,7 +107,7 @@
     "name": "Star Channel",
     "url": "https://cdn03.gigared.com.ar/live/eds/Star_Channel/sa_live_dash/Star_Channel.mpd",
     "logo": "https://geo.edge.pontiscloud.com:9002/images/42/CH_LOGO/400/400/0/0/6901418607879.png",
-    "group": "CINE_Y_SERIES",
+    "group": "PELICULAS",
     "drm": {
       "type": "clearkey",
       "headers": {
@@ -101,7 +122,7 @@
     "name": "Sony Channel",
     "url": "https://cdn02.gigared.com.ar/live/eds/Sony_Channel/sa_live_dash/Sony_Channel.mpd",
     "logo": "https://geo.edge.pontiscloud.com:9002/images/113/CH_LOGO/400/400/0/0/86995730071579.png",
-    "group": "CINE_Y_SERIES",
+    "group": "PELICULAS",
     "drm": {
       "type": "clearkey",
       "headers": {
@@ -151,14 +172,6 @@
     "group": "PELICULAS",
     "language": "No verificado",
     "referer": "https://vaughn.live/juancine_tv/"
-  },
-  {
-    "name": "Películas Infantiles",
-    "url": "https://stream-cdn-iad3.vaughnsoft.net/play/live_mega_kids.flv",
-    "logo": "",
-    "group": "INFANTILES",
-    "language": "No verificado",
-    "referer": "https://vaughn.live/mega_kids/"
   },
   {
     "nombre": "Cinecanal",
@@ -451,7 +464,7 @@
   {
     "nombre": "Space HD (HEX)",
     "url": "https://cdnbarinas.tvzamora.com/space/index.m3u8",
-    "categoria": "Cine",
+    "categoria": "PELICULAS",
     "subcategoria": "Peliculas",
     "logo": "https://raw.githubusercontent.com/TheBUSHIDO/canales/refs/heads/main/img/Space.png",
     "ua": "Mozilla/5.0 (Linux; Android 10; Chromecast) AppleWebKit/537.36",
